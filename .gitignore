@@ -1,9 +1,30 @@
-
+# Local runtime & NASA IRSA caches
 cache/
 backend/cache/
+
+# Python artifacts & virtual environments
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.pytest_cache/
 .venv/
 backend/.venv/
-node_modules/
 
+# Node.js & Next.js build outputs
+node_modules/
+.next/
+frontend/.next/
+out/
+dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
