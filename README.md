@@ -242,6 +242,8 @@ python -m backend.diagnostics.test_100_samples
 │   │   ├── spherex_100_samples.json     # Normalized 100 real SPHEREx samples dataset
 │   │   └── test_100_samples_report.json # E2E verification report (100/100 PASS)
 │   └── diagnostics/                     # Dataset builder & automated verification suites
+├── docs/
+│   └── SPECIFICATION.md                 # Project specification (Data analysis, Interactive Sky Map & Multi-Epoch design)
 ├── frontend/                            # Standalone Next.js 16 + React 19 UI concept ("Astraea — Celestial Storyteller")
 ├── run_backend.py                       # Main entrypoint launching FastAPI on http://localhost:8080
 ├── requirements.txt                     # Python dependencies
